@@ -43,6 +43,14 @@ Raw repository data is full of noise. **PromptGit** filters that noise into pure
 
 ---
 
+## 🗺️ System Flow Documentation
+
+Want to understand exactly how the engine transforms a raw GitHub URL into an AI prompt, step-by-step? See the full pipeline breakdown:
+
+📄 **[`docs/SENTINEL_FLOW.md`](docs/SENTINEL_FLOW.md)** — End-to-end Sentinel System flow: input → normalization → GitHub fetch → tree transform → LLM synthesis → output.
+
+---
+
 ## 🔗 Going Live (Vercel)
 
 **PromptGit** is ready for professional deployment. To launch your own instance of the synthesis engine:
